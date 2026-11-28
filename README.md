@@ -1,6 +1,6 @@
 sudosilo
 
-This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 215 repos are documented so far.
+This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 220 repos are documented so far.
 
 Games
 
@@ -21,12 +21,13 @@ CoffeeKit One. A coffee shop training game with kitchen display orders and clean
 DEF CON Trail. A road trip survival game about getting a crew to a hacker conference in Las Vegas. Live at defcon-trail.vercel.app.  
 Drive-Thru Dental Simulator. A drive-thru dental simulator game played in the browser. Live at 2026-11-05-drive-thru-dental.vercel.app.  
 EDMIA. Falling block color match game where every move adds to the music. Live at edmia.vercel.app.  
+Family Tree. A year by year family and career simulation.  
 Fashionocalypse. A strategy game about containing ten fashion brands on a spinning globe.  
 Field Dispatch. A field service dispatch game where crews drive real roads to repair cameras and fill tickets. Live at 2026-11-04-field-dispatch.vercel.app.  
 FLIPCOUNT. Eight counting toys including a flip dot display, an abacus, and number scripts. Live at flipcount-game.vercel.app.  
 FogWarren. A retro desktop fog of war maze game with mines and a hidden picture. Live at fogwarren-vx.vercel.app.  
 Forkmill. A voice text adventure mill that uses an AI engine.  
-Ghost Wing. Repo named Ghost Wing whose page is currently a tile placing game.  
+Ghost Wing. An aircraft game with a hangar, loadouts, and drone defense missions.  
 Gladhand Dockyard. A truck and trailer backing sim set in a busy dock yard and city.  
 Hopper. An endless side scroller with kinetic obstacles, zones, and combos. Live at 2026-11-25-green-hopper.vercel.app.  
 Infinicanvan. An infinite zooming canvas with drawing tools and growing trees. Live at infinicanvan.vercel.app.  
@@ -35,6 +36,7 @@ J30P4RDY. A Jeopardy style lyrics quiz where players race to buzz in on song clu
 Just Five More. A work game with seven tasks, excuse memos, and a performance review. Live at 2026-11-19-blue-just-five-more.vercel.app.  
 lARTte. A latte art simulator with pours, garnishes, blended drinks, and a coffee shop shift game. Live at lartte.vercel.app.  
 Lob Hill. Wireframe tank artillery from a dug in turret, with duel and defense modes. Live at 2026-11-25-purple-lobhill.vercel.app.  
+Lumbricus. A burrowing game where you play a worm in soil.  
 Mail-ionaire. A mail room tycoon game cloned from Mill-ionaire, with its own save and score board. Live at mail-ionaire.vercel.app.  
 Mary Jane-Man. Small arcade style browser game with a start screen and try again.  
 Mill-ionaire. A letter shop tycoon built around a simulated knee mill that grows into a factory floor. Live at mill-ionaire.vercel.app.  
@@ -52,6 +54,7 @@ Rogue Rail. Drum and bass corridor rail shooter with music built in. Live at rog
 Scorpion Supper. An endless arcade game where a scorpion eats to grow and hides from coyotes. Live at scorpion-supper.vercel.app.  
 Skwiggle. Never ending line drawing game with mint support, later replaced by a Vercel host stumbler. Live at skwiggle.vercel.app.  
 Sky Flow. A tower crane game where you stack crates before time runs out. Live at skyflow-orange.vercel.app.  
+Soda Shelf. An isometric pixel game about stocking a soda kiosk shelf.  
 SpaceOut. Paddle and ball brick breaker with waves and touch controls. Live at spaceout-mu.vercel.app.  
 Spy Hunt. A phone map game where red and blue spies hunt each other. Live at spyhunt.vercel.app.  
 Stackloom. A studio game with orders, terminals, agents, developers, and offices. Live at stackloom-meta.vercel.app.  
@@ -70,6 +73,7 @@ Tower Builder. Beam building tower game that tests your design against wind and 
 Tower Builder 2. Second version of the tower builder game, with an info button explaining the rules.  
 Turret Sight. A low poly tank artillery game aimed from the driver seat. Live at turret-sight.vercel.app.  
 Welcome to the Madness. x. Live at welcome-to-the-madness.vercel.app.  
+What Are You. A collection of 24 short quizzes that tell you which thing you are.  
 Who Is The Final Victor. A canvas game with a pink accent look. Live at final-vector-six.vercel.app.  
 Zion Wakes. A story and map toy that loads the Agent Test Bed city and lets you move, name, and judge its places. Live at 2026-11-16-orange-zion.vercel.app.
 
@@ -187,6 +191,7 @@ Locker Screen. A parcel locker kiosk screen with code entry, languages, and repa
 Manual Rebuild. Turns manual figures into traced parts with an exploded 3D view.  
 Mohave Browser. Small Android web browser built on the Gecko engine.  
 Note Note Note. Turns a picture into colored squares you group into notes and connect with lines. Live at note-note-note.vercel.app.  
+Parallax Wire. Turns multi phone photos and 3D captures into refined images and wireframes. Live at 2026-11-27-orange-parallaxwire.vercel.app.  
 Paycheck Hub. Splits a paycheck into bills and spending buckets with fixed rules. Live at shitty-ass-finance.vercel.app.  
 PDF Text Editor. Open a PDF, tap a line of text, and change what it says without leaving your device. Live at pdf-yourself.vercel.app.  
 Pipeline Builder. A stack planning tool with a builder, randomizer, diagram, and templates. Live at pipeline-builder-azure-kappa.vercel.app.  
@@ -243,15 +248,15 @@ Topo Wars Server. The battle server that keeps Topo Wars friend games in sync. L
 
 Recent changes
 
-2026-11-26. Turret Sight. Created Turret Sight, a low poly tank artillery game aimed from the turret seat.  
-2026-11-26. Lob Hill. Created Lob Hill with hatch aiming, a map view, a computer opponent, and pass and play.  
-2026-11-26. Hopper. Flight rings, updrafts, and islands are twice as high.  
-2026-11-26. Polygon Starfighter. Added a Story mode campaign with briefings and ship unlocks.  
-2026-11-26. Bingo Server. Created the bingo server, which deals cards, tracks called numbers, and checks claims.  
-2026-11-26. Bingo. Created the bingo game page with joining, a card, calling the next number, claiming bingo, and starting a new game.  
-2026-11-26. Casino Server. Created the casino server with a shared shoe blackjack table, then added a Texas hold em table.  
-2026-11-26. Pixel Casino. Created pixel video blackjack and pixel Texas hold em pages that play at shared tables.  
-2026-11-26. Ghost Wing. Created Ghost Wing v1 as a single page tile placing game.  
-2026-11-26. Centipede Text Edition. Created Centipede Text Edition, then added a page description and favicon.
+2026-11-27. Field Twin. Added a ticket clock that logs time on site on the ticket and syncs it.  
+2026-11-27. Hopper. Version 7 added Up Mode, with vertical towers, left and right steering, and bounce ledges that work on their own.  
+2026-11-27. Ghost Wing. Replaced the tile game that landed here by mistake with Ghost Wing, an aircraft game.  
+2026-11-27. Rocketbench. Version 2 added a round planet with orbits, a thermal model, drogue and main parachutes, and rocket tiers with a hangar.  
+2026-11-27. Soda Shelf. Created Soda Shelf, an isometric pixel game about stocking a soda kiosk.  
+2026-11-27. What Are You. Created What Are You, a collection of ten question quizzes that tell you which thing you are.  
+2026-11-27. Lumbricus. Created Lumbricus, a burrowing game where you play a worm digging through soil.  
+2026-11-27. Family Tree. Created Family Tree, a year by year page with money, income per year, a home, and a family tree.  
+2026-11-27. Parallax Wire. Created Parallax Wire, a page that turns photos from several phones into refined images and 3D wireframes.  
+2026-11-26. Turret Sight. Created Turret Sight, a low poly tank artillery game aimed from the turret seat.
 
 Updated automatically by the scribe.
