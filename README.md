@@ -1,12 +1,13 @@
 sudosilo
 
-This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 220 repos are documented so far.
+This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 224 repos are documented so far.
 
 Games
 
 A Canticle for Pajamastan. A top down action role playing game set in Pajamastan with a playable slice and a relay. Live at a-canticle-for-pajamastan.vercel.app.  
 Ascend. A vertical climbing game with many modes and global leaderboards. Live at ascend-pearl-ten.vercel.app.  
 Atlas of Tiles. x. Live at tile-spinner.vercel.app.  
+Balloon Bay. An arcade game where you drop balloons on targets from the air. Live at sudosilo.github.io/2026-11-28-orange-balloondrop.  
 Bee Sim. Browser bee strategy game with generated terrain, zones, and a mosaic mode. Live at beesim-green.vercel.app.  
 Bee Wars. A territory control game where two bee colonies fight over a meadow. Live at beewars.vercel.app.  
 Bingo. A shared bingo game page with a rotating caller. Live at 2026-11-26-orange-bingo.vercel.app.  
@@ -59,6 +60,7 @@ SpaceOut. Paddle and ball brick breaker with waves and touch controls. Live at s
 Spy Hunt. A phone map game where red and blue spies hunt each other. Live at spyhunt.vercel.app.  
 Stackloom. A studio game with orders, terminals, agents, developers, and offices. Live at stackloom-meta.vercel.app.  
 Starwake. A star chart game where a grey Bloom eats the map and you race it. Live at starwake-game.vercel.app.  
+Supply Drop. A flying game where a freighter drops free fall crates onto drop zones. Live at sudosilo.github.io/2026-11-28-blue-supplydrop.  
 Tanks and Zombies. Tank versus zombie horde wave shooter with unlockable skins. Live at tanksandzombies.vercel.app.  
 Ten Turn Machine. A Rube Goldberg style puzzle where you build a ball machine in ten turns. Live at 2026-11-25-ten-turn-machine.vercel.app.  
 Territory Control. Early first version of a map based territory war game.  
@@ -71,10 +73,11 @@ Topdown Pixeltowns. Top down pixel town game, the single file version of Topdown
 Topo Wars. Turn based war game played on real map terrain with computer, friend, and zombie modes. Live at topo-wars.vercel.app.  
 Tower Builder. Beam building tower game that tests your design against wind and earthquakes. Live at tower-builder-five.vercel.app.  
 Tower Builder 2. Second version of the tower builder game, with an info button explaining the rules.  
+Trebuchet. A siege launcher game with a trebuchet, a bungee launcher, an onager and an air cannon. Live at sudosilo.github.io/2026-11-28-blue-trebuchet.  
 Turret Sight. A low poly tank artillery game aimed from the driver seat. Live at turret-sight.vercel.app.  
 Welcome to the Madness. x. Live at welcome-to-the-madness.vercel.app.  
 What Are You. A collection of 24 short quizzes that tell you which thing you are.  
-Who Is The Final Victor. A canvas game with a pink accent look. Live at final-vector-six.vercel.app.  
+Who Is The Final Victor. A canvas game with a pink accent look. Live at final-vector.vercel.app.  
 Zion Wakes. A story and map toy that loads the Agent Test Bed city and lets you move, name, and judge its places. Live at 2026-11-16-orange-zion.vercel.app.
 
 Music and Visualizers
@@ -118,6 +121,7 @@ Tinewood Keys. Browser electric piano with sustain, octaves, and knobs. Live at 
 Restaurant Tech
 
 Boba Break-Even. Break-even calculator and seven day shop game for a bubble tea shop. Live at boba-breakeven-x8k4.vercel.app.  
+Boba Loyalty. A digital stamp card for a boba tea shop with staff stamping and redeeming.  
 Check-In Kiosk. Guest check-in kiosk with walk-ins, reservations, and a staff area. Live at checkin-kiosk-bice.vercel.app.  
 Coffee Autosim. Live blueprint simulator of a coffee shop floor with baristas. Live at coffee-autosim.vercel.app.  
 Lane Listener. A drive-thru order listener that turns typed or spoken orders into a ticket. Live at 2026-11-19-orange-drivethru.vercel.app.  
@@ -134,7 +138,7 @@ Field and Equipment
 Aerophin Twin. Drawing set and interactive 3D part models for two coffee machine designs. Live at aerophin-twin.vercel.app.  
 Delivery Twin. A phone friendly field log with a map, receipts, and mileage, now with a food spots layer. Live at delivery-twin.vercel.app.  
 Delivery Twin Violet. A parts inventory app for field crews in the Delivery Twin family. Live at delivery-twin-violet.vercel.app.  
-Drone Training Page. Landing page for a Part 107 drone pilot training program in northern Arizona. Live at dronecamp.vercel.app.  
+Drone Training Page. Landing page and student courseware for a Part 107 drone pilot training program in northern Arizona. Live at sudosilo.github.io/dronecamp.  
 Field Study. Study app with flashcards, quizzes, and drills in career and flashcard modes. Live at field-study-pi.vercel.app.  
 Field Twin. A field log with a map, receipts, mileage, and an Android app that tracks stops. Live at field-twin-teal.vercel.app.  
 Field Twin Glaucous. A phone app that scores road quality from steering wheel vibration. Live at field-twin-glaucous.vercel.app.  
@@ -248,15 +252,15 @@ Topo Wars Server. The battle server that keeps Topo Wars friend games in sync. L
 
 Recent changes
 
+2026-11-28. Drone Training Page. Added student courseware at /learn behind a Supabase login: the full Part 107 knowledge course with lessons, module quizzes, a timed practice exam, and simulations.  
+2026-11-28. MobbyHill. MobbyHill is now a small shell plus two code modules, data.js and game.js.  
+2026-11-28. Trebuchet. Created Trebuchet, a siege launcher game with a trebuchet, a bungee launcher, an onager and an air cannon, in distance and siege modes.  
+2026-11-28. Supply Drop. Created Supply Drop, a game where a four engine freighter flies a route and drops free fall crates onto drop zones.  
+2026-11-28. Balloon Bay. Created Balloon Bay, a game where you steer a reticle onto targets and drop balloons on them.  
+2026-11-28. Boba Loyalty. Created Boba Loyalty, a loyalty card for a tea shop with a Pages site, an API and a database.  
 2026-11-27. Field Twin. Added a ticket clock that logs time on site on the ticket and syncs it.  
-2026-11-27. Hopper. Version 7 added Up Mode, with vertical towers, left and right steering, and bounce ledges that work on their own.  
-2026-11-27. Ghost Wing. Replaced the tile game that landed here by mistake with Ghost Wing, an aircraft game.  
-2026-11-27. Rocketbench. Version 2 added a round planet with orbits, a thermal model, drogue and main parachutes, and rocket tiers with a hangar.  
-2026-11-27. Soda Shelf. Created Soda Shelf, an isometric pixel game about stocking a soda kiosk.  
-2026-11-27. What Are You. Created What Are You, a collection of ten question quizzes that tell you which thing you are.  
-2026-11-27. Lumbricus. Created Lumbricus, a burrowing game where you play a worm digging through soil.  
-2026-11-27. Family Tree. Created Family Tree, a year by year page with money, income per year, a home, and a family tree.  
-2026-11-27. Parallax Wire. Created Parallax Wire, a page that turns photos from several phones into refined images and 3D wireframes.  
-2026-11-26. Turret Sight. Created Turret Sight, a low poly tank artillery game aimed from the turret seat.
+2026-11-27. Rogue Rail. Added a bright sunset display mode as the default, with Classic still on the title screen and the B key.  
+2026-11-27. Who Is The Final Victor. Added a light Day mode as the default, keyboard play, a canvas that fits any screen, and shared Score Hub scores with world and device boards.  
+2026-11-27. Pajamastan Space Administration. Added a link between this page and Rocketbench, and a space weather launch badge.
 
 Updated automatically by the scribe.
