@@ -1,6 +1,6 @@
 sudosilo
 
-This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 224 repos are documented so far.
+This account holds a large set of small web apps, games, tools, and backends. Every live app is loaded and clicked through every morning by Control Troll, an automated test system, and every update gets a changelog entry and a release. 235 repos are documented so far.
 
 Games
 
@@ -12,6 +12,7 @@ Bee Sim. Browser bee strategy game with generated terrain, zones, and a mosaic m
 Bee Wars. A territory control game where two bee colonies fight over a meadow. Live at beewars.vercel.app.  
 Bingo. A shared bingo game page with a rotating caller. Live at 2026-11-26-orange-bingo.vercel.app.  
 BIRDIXEL. Bird territory game with free paint and stained glass modes. Live at birdix.vercel.app.  
+Buffet Tycoon. A restaurant game where you run a buffet with a host stand, bussers, and staff. Live at sudosilo.github.io/2026-11-28-green-buffet-tycoon/2026-11-28-green-buffet-v3.html.  
 CARCHIVE. Browser card duel game with a deck builder and duel records. Live at carchive-nine.vercel.app.  
 Centipede Text Edition. A centipede arcade shooter drawn entirely in letters. Live at 2026-11-26-orange-centipede.vercel.app.  
 Chicken Farm. Pixel art chicken farm builder and simulator. Live at pixelcoop-farm.vercel.app.  
@@ -52,9 +53,11 @@ Pipe Weave. x. Live at 2026-11-16-pipe-weave.vercel.app.
 Pixel Casino. Pixel style video blackjack and Texas hold em played at shared tables. Live at 2026-11-26-orange-casino.vercel.app/blackjack.html.  
 Polygon Starfighter. A wireframe space shooter with five ships, many modes, story missions, and online scores.  
 Rogue Rail. Drum and bass corridor rail shooter with music built in. Live at rogue-rail.vercel.app.  
+Scope Control. An air traffic control shift game where you set altitude, speed, and heading. Live at 2026-12-02-purple-scopecontrol.vercel.app.  
 Scorpion Supper. An endless arcade game where a scorpion eats to grow and hides from coyotes. Live at scorpion-supper.vercel.app.  
 Skwiggle. Never ending line drawing game with mint support, later replaced by a Vercel host stumbler. Live at skwiggle.vercel.app.  
 Sky Flow. A tower crane game where you stack crates before time runs out. Live at skyflow-orange.vercel.app.  
+Snug Wars. A top down strategy game with astronauts against aliens, wolves against coyotes, and squirrels. Live at snug-wars.vercel.app.  
 Soda Shelf. An isometric pixel game about stocking a soda kiosk shelf.  
 SpaceOut. Paddle and ball brick breaker with waves and touch controls. Live at spaceout-mu.vercel.app.  
 Spy Hunt. A phone map game where red and blue spies hunt each other. Live at spyhunt.vercel.app.  
@@ -103,6 +106,7 @@ Phasewell Scope. Dual channel browser scope that compares a song file with the m
 PIXELMILL. Toolpath simulator that cuts endless pixel programs. Live at pixelmill.vercel.app.  
 Rainbow Run. A wall of phones that shows synced visualizer scenes for the stompbox API. Live at rainbow-run-ochre.vercel.app.  
 raineurysm. A rain music toy where falling rain hits vessels that play notes. Live at raineurysm.vercel.app.  
+RAT-30 Visual Deck. A visual deck page for the RAT-30 taken from the live site. Live at rat30-deck.vercel.app.  
 Rogue Analog Transducer. Music player with a track hub and a visualizer for each song. Live at rat-site-gilt.vercel.app.  
 Scope Listener. An oscilloscope that compares a song to the phone mic and shows the offset. Live at scope-listener.vercel.app.  
 Screensaver. Audio reactive screensaver with seven visual modes. Live at screensaver-musicfx.vercel.app.  
@@ -136,9 +140,11 @@ Field and Equipment
 
 67 Press Processor. Box dieline designer and press roll layout tool. Live at 67-press-proccessor.vercel.app.  
 Aerophin Twin. Drawing set and interactive 3D part models for two coffee machine designs. Live at aerophin-twin.vercel.app.  
+CYD Game. First proof firmware and web flasher for the ESP32-2432S028R Cheap Yellow Display board. Live at sudosilo.github.io/2026-12-04-blue-cydgame/2026-12-04-blue-cydgame-v1.html.  
 Delivery Twin. A phone friendly field log with a map, receipts, and mileage, now with a food spots layer. Live at delivery-twin.vercel.app.  
 Delivery Twin Violet. A parts inventory app for field crews in the Delivery Twin family. Live at delivery-twin-violet.vercel.app.  
 Drone Training Page. Landing page and student courseware for a Part 107 drone pilot training program in northern Arizona. Live at sudosilo.github.io/dronecamp.  
+Espilo. Firmware for an ESP32-S3 remote power button with a login, motion watch, and SD logging.  
 Field Study. Study app with flashcards, quizzes, and drills in career and flashcard modes. Live at field-study-pi.vercel.app.  
 Field Twin. A field log with a map, receipts, mileage, and an Android app that tracks stops. Live at field-twin-teal.vercel.app.  
 Field Twin Glaucous. A phone app that scores road quality from steering wheel vibration. Live at field-twin-glaucous.vercel.app.  
@@ -161,6 +167,7 @@ Mind Globe. 3D globe where your notes become land. Live at ming-globe.vercel.app
 Mission Operator. Location aware scanner console for nearby aircraft, radios, mesh nodes, and towers. Live at mission-operator.vercel.app.  
 Mission Operator Next. Field scanner console for nearby aircraft, radios, mesh nodes, and towers, rebuilt with honest error states. Live at mission-operator-next.vercel.app.  
 Parcelsun. A solar heat model for a parcel locker with a four module default.  
+Printscout. A ranking of 3D printed parts selling on Etsy, with a backend and a web page. Live at 2026-12-03-blue-printscout.vercel.app.  
 Threat Atlas. Interactive globe of security threats with layers, filters, and country intel. Live at threat-atlas-two.vercel.app.
 
 Tools
@@ -201,10 +208,12 @@ PDF Text Editor. Open a PDF, tap a line of text, and change what it says without
 Pipeline Builder. A stack planning tool with a builder, randomizer, diagram, and templates. Live at pipeline-builder-azure-kappa.vercel.app.  
 Repo Cloner. A tool that hunts open source games with sellable licenses and grades them as reskin bases. Live at repo-cloner-khaki.vercel.app.  
 Repo Find. Search and watch tool for code repos, archives, and sites. Live at repofind-delta.vercel.app.  
+Restarting. A black screen in the style of a computer restart, with a spinning ring. Live at 2026-12-03-green-restarting.vercel.app.  
 Retro Software Catalog. A retro styled catalog page for the developer's apps.  
 Road Layers. A browser tool that stacks cars from several drive clips onto one road. Live at downfree-foundry.vercel.app.  
 Rocketbench. A rocket flight simulator where you stack parts, stage, and fly missions.  
 Rosetta Pone. A cuneiform to English translator with a sign keyboard. Live at rosetta-pone.vercel.app.  
+Rust Stumbler. An app that serves up Rust concepts one at a time, with a history and a saved list. Live at 2026-12-01-orange-ruststumbler.vercel.app.  
 SecureOps. Private operations app with a login, encrypted storage, and a locked down page. Live at secureops-pi.vercel.app.  
 Signal Snapshot. Panel that shows trading signals checked by the signal snapshot backend. Live at virality-snapshot.vercel.app.  
 Thanks For Watching. A shuffle player for uploaded media with profiles, badges, a trim editor, and email code sign in. Live at thanks-for-watching.vercel.app.  
@@ -216,11 +225,13 @@ Pajamastan
 Badge Tool. A badge designer with templates, people, and a paper mockup reader. Live at pajamastan-badge-tool.vercel.app.  
 Pajamastan. The official site of the micronation of Pajamastan. Live at pajamastan.vercel.app.  
 Pajamastan Invoices. Seller and buyer invoices with a Pajamastan letterhead tab.  
+Pajamastan Presentations. A slide maker with layouts, titles, text, and pictures that can present the deck.  
 Pajamastan Space Administration. A space weather globe with a solar burst simulator and live satellite positions. Live at pajamastan-space-administration.vercel.app.  
 Pajamastan Warrants. Public record page that lists the active warrants docket and checks for new ones. Live at pajamastan-warrants.vercel.app.
 
 Backends and Infrastructure
 
+Ad Server. A server that serves ads to other sites, counts views and taps, and favors what people tap most.  
 Agent Orange. An AI agent that builds the north and east side of a shared line drawn city. Live at 2026-10-22-orange-agent.vercel.app.  
 Agent Test Bed. A shared city where AI agents take turns building, with a viewer and a web API. Live at 2026-10-18-orange-testbed.vercel.app.  
 Agent Test Bed Sandbox. A sandbox copy of the agent test bed where AI agents build a shared city.  
@@ -252,15 +263,15 @@ Topo Wars Server. The battle server that keeps Topo Wars friend games in sync. L
 
 Recent changes
 
-2026-11-28. Drone Training Page. Added student courseware at /learn behind a Supabase login: the full Part 107 knowledge course with lessons, module quizzes, a timed practice exam, and simulations.  
-2026-11-28. MobbyHill. MobbyHill is now a small shell plus two code modules, data.js and game.js.  
-2026-11-28. Trebuchet. Created Trebuchet, a siege launcher game with a trebuchet, a bungee launcher, an onager and an air cannon, in distance and siege modes.  
-2026-11-28. Supply Drop. Created Supply Drop, a game where a four engine freighter flies a route and drops free fall crates onto drop zones.  
-2026-11-28. Balloon Bay. Created Balloon Bay, a game where you steer a reticle onto targets and drop balloons on them.  
-2026-11-28. Boba Loyalty. Created Boba Loyalty, a loyalty card for a tea shop with a Pages site, an API and a database.  
-2026-11-27. Field Twin. Added a ticket clock that logs time on site on the ticket and syncs it.  
-2026-11-27. Rogue Rail. Added a bright sunset display mode as the default, with Classic still on the title screen and the B key.  
-2026-11-27. Who Is The Final Victor. Added a light Day mode as the default, keyboard play, a canvas that fits any screen, and shared Score Hub scores with world and device boards.  
-2026-11-27. Pajamastan Space Administration. Added a link between this page and Rocketbench, and a space weather launch badge.
+2026-12-05. Manual Rebuild. Added an instructor.  
+2026-12-04. Field Twin. The Field Twin Companion round screen keeps its middle clear for the map: small compass letters on the rim, a small speed readout and a signal icon in the corners, and no status words.  
+2026-12-04. Snug Wars. Created Snug Wars, a top down strategy game.  
+2026-12-04. CYD Game. Created CYD Game, first proof firmware for the ESP32-2432S028R board, often called the Cheap Yellow Display.  
+2026-12-03. Printscout. Created Printscout, a ranking of 3D printed parts selling on Etsy, with a backend and a web page.  
+2026-12-03. Espilo. Created Espilo, firmware for an ESP32-S3 remote power button with a setup page, snapshot, power and reset actions, and wifi updates.  
+2026-12-03. Restarting. Created Restarting, a black screen in the style of a computer restart with a spinning ring and the word Restarting.  
+2026-12-02. Ascend. Added a cover image, a Facebook Instant Games build with icon, cover, banner and preview video, and a one download upload kit.  
+2026-12-02. raineurysm. Added a Windows desktop build for Steam.  
+2026-12-02. Scope Control. Created Scope Control, an air traffic control shift game.
 
 Updated automatically by the scribe.
