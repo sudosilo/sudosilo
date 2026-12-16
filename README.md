@@ -10,10 +10,10 @@ How it runs. Four automated workers keep the account maintained. The morning che
 
 Latest updates
 
+2026-12-16. Itchy Troll. Shipped the gated FAIRING build on the Dec 13 source, with a sticky RIDE button and a how to play line.  
 2026-12-15. PLC 3D. Created PLC 3D, a simulated PLC with a 3D work cell you can spin and zoom.  
 2026-12-15. Zion City Record. Created Zion City Record, a running record of a city built by AI agents one turn at a time.  
 2026-12-14. Manual Rebuild. Deleted books stay deleted.  
-2026-12-14. Shirts. Urban Camel shirt now reads URBAN CAMELFLAGE, with the listing and design pack updated to match.  
-2026-12-13. Steward Repo. Added a daily report of what the Commissioner tried, whether it merged, and a retry command if it did not.
+2026-12-14. Shirts. Urban Camel shirt now reads URBAN CAMELFLAGE, with the listing and design pack updated to match.
 
 Updated automatically by the scribe.
