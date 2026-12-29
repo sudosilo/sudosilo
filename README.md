@@ -2,9 +2,9 @@ sudosilo
 
 Solo developer shipping small web apps, games, tools, and backends, most of them built and deployed from a phone. The full catalog, sorted and searchable, lives at mohave.wtf.
 
-By the numbers. 334 repos and 245 live apps: 122 games, 72 tools, 46 music and visualizer apps, 34 backends, 24 field and equipment apps, 12 restaurant tech apps, 12 maps and research apps, and 8 Pajamastan projects. 811 releases published, each with a changelog entry.
+By the numbers. 336 repos and 246 live apps: 123 games, 72 tools, 46 music and visualizer apps, 34 backends, 24 field and equipment apps, 12 restaurant tech apps, 12 maps and research apps, and 8 Pajamastan projects. 824 releases published, each with a changelog entry.
 
-Health. Every live app is opened and clicked through each morning by Control Troll. On the last check, 2026-12-27, 183 of 184 apps loaded and 177 passed all of their tests, out of 270 scripted tests in total. The daily record goes back 76 days, to 2026-10-11.
+Health. Every live app is opened and clicked through each morning by Control Troll. On the last check, 2026-12-28, 183 of 184 apps loaded and 177 passed all of their tests, out of 270 scripted tests in total. The daily record goes back 77 days, to 2026-10-11.
 
 How it runs. Four automated workers keep the account maintained. The morning check tests every app. A fix agent opens pull requests for anything broken. A scribe writes the changelogs, releases, and READMEs. HeckleTroll reviews every new commit and posts what it finds.
 
